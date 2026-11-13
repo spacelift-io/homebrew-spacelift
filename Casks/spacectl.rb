@@ -9,7 +9,7 @@ cask "spacectl" do
   name "spacectl"
   desc "Spacelift client and CLI"
   homepage "https://github.com/spacelift-io/spacectl"
-  version "1.29.1"
+  version "1.30.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -23,22 +23,22 @@ cask "spacectl" do
   on_macos do
     on_intel do
       url "https://github.com/spacelift-io/spacectl/releases/download/v#{version}/spacectl_#{version}_darwin_amd64.zip"
-      sha256 "3e41579c7fd6646e7d07390346ff4ffcee12f1e4720b5b8b09e3efee67a41306"
+      sha256 "416feb56e47695164047ef3b6d78935bfe093ecb7be8e723fe8aad2b86ccae22"
     end
     on_arm do
       url "https://github.com/spacelift-io/spacectl/releases/download/v#{version}/spacectl_#{version}_darwin_arm64.zip"
-      sha256 "44bdda91dce71c97bc08f8ff7304cb0ade1dd5783a75d42397d619767a09db74"
+      sha256 "9442ebef2f534d83b08c13af365608517815f26fa442dc9def6b6f2acce87159"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/spacelift-io/spacectl/releases/download/v#{version}/spacectl_#{version}_linux_amd64.zip"
-      sha256 "fba7961e3630865d3b2b79eb15ccb51654ae3cf6e6530e4794b63ee73840b1c5"
+      sha256 "f7ea11044bdaf06ec9c760003e002aad2635749bf1f488f6204dc3d83d3aaf82"
     end
     on_arm do
       url "https://github.com/spacelift-io/spacectl/releases/download/v#{version}/spacectl_#{version}_linux_arm64.zip"
-      sha256 "dcfc9b4a61f3907494330fa3887997b626054cf2732869afdeb70454f2bf9437"
+      sha256 "cd477088c4ad257f290351f081f4eebd8baa8c577cdd540e8ab874221aa802bc"
     end
   end
 
